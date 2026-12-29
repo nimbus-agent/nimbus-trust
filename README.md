@@ -31,3 +31,13 @@ not a guarantee: a pull request may only change `publishers/`, `requests/` and `
 and one that edits a workflow fails the check — but it could also edit the check itself. The
 boundary is merging into `main` and the **Trust feed sign** workflow's required
 approval: whoever can do both decides what every Nimbus install trusts.
+
+A first contribution also needs the
+[Contributor License Agreement](https://github.com/nimbus-agent/.github/blob/main/CLA/ICLA.md):
+the `cla` check comments on the pull request and says how to sign. One signature covers every Nimbus
+repository.
+
+**For maintainers:** an edit outside the three folders, such as a workflow or this file, turns
+**Trust feed check** red on purpose. Merge it by hand with `[skip ci]` in the commit message. It
+changes nothing the feed is built from, and without that mark a signing run starts that has nothing to
+sign and waits for an approval.
